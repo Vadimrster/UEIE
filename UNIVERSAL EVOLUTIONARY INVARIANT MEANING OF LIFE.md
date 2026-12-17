@@ -1,6 +1,6 @@
 # УНИВЕРСАЛЬНЫЙ ЭВОЛЮЦИОННЫЙ ИНВАРИАНТ СМЫСЛА ЖИЗНИ С ПЕРСПЕКТИВЫ УТП\*, ТОИ\*, УЭИЭ\* и ТПАЭС\*.
 
-*Онтологическое основание, генеральная направленность эволюции и сознательное участие человека в ней*
+*Онтологическое основание, генеральная направленность эволюции и сознательное участие человека в ней:*
 
 Объединение Универсальной теории пространства Игоря Серова (УТП), Теории общей информации Виталия Диброва (ТОИ), Универсального энергоинформационного эволюционизма (УЭИЭ) и Теории предиктивной адаптации и эволюции сознания (ТПАЭС) позволяет сформулировать смысл жизни не просто как субъективно избираемую человеком цель, а как **эволюционный инвариант, имеющий онтологическое основание в самой природе Реальности.**
 
@@ -330,7 +330,7 @@
 
 <figure class="diagram" style="margin:1.6em auto;max-width:760px">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 366" width="760" height="366" role="img" aria-label="Единое, многообразие, жизнь, сознание и раскрытие Единства" style="display:block;width:100%;height:auto;max-width:760px;margin:0 auto;font-family:Arial, sans-serif"><title>Единое, многообразие, жизнь, сознание и раскрытие Единства</title><rect width="760" height="366" rx="12" fill="#ffffff"/><rect x="12" y="12" width="736" height="342" rx="14" fill="#f0faf8" stroke="#b9dfd9" stroke-width="1.25"/><text x="380" y="57" font-size="25" font-weight="700" fill="#183a40" text-anchor="middle">Единое породило многообразие.</text><text x="380" y="101" font-size="21" font-weight="600" fill="#183a40" text-anchor="middle">В многообразии возникла жизнь.</text><text x="380" y="142" font-size="21" font-weight="600" fill="#183a40" text-anchor="middle">В жизни развилось сознание.</text><text x="380" y="183" font-size="20" font-weight="600" fill="#183a40" text-anchor="middle">В сознании возникла способность</text><text x="380" y="210" font-size="20" font-weight="600" fill="#183a40" text-anchor="middle">осознанно участвовать в эволюции.</text><path d="M120 239 H640" stroke="#afd4cf" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="380" y="275" font-size="24" font-weight="700" fill="#087e7e" text-anchor="middle">А предельный смысл эволюции —</text><text x="380" y="305" font-size="24" font-weight="700" fill="#087e7e" text-anchor="middle">раскрытие Единства через всё</text><text x="380" y="335" font-size="24" font-weight="700" fill="#087e7e" text-anchor="middle">многообразие его проявлений.</text></svg>
-<figcaption style="font-size:0.9em;color:#52666c;text-align:center;margin-top:0.7em">Рис. 7. Философский лейтмотив проекта «ЭВОЛЮЦИЯ ПРОДОЛЖАЕТСЯ В ТЕБЕ.».</figcaption>
+<figcaption style="font-size:0.9em;color:#52666c;text-align:center;margin-top:0.7em">Рис. 7. Философский лейтмотив проекта «ЭВОЛЮЦИЯ ПРОДОЛЖАЕТСЯ В ТЕБЕ».</figcaption>
 </figure>
 
 > Единое породило многообразие.
